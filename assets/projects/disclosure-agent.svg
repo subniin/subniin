@@ -1,20 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" role="img" aria-label="공시 질의응답 Agent">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" role="img" aria-label="Disclosure Q&amp;A Agent">
 <rect width="800" height="500" fill="#0d1117"/>
-<text x="400" y="90" font-size="38" font-weight="700" fill="#e6edf3" text-anchor="middle">공시 질의응답 Agent</text>
+<text x="400" y="90" font-size="38" font-weight="700" fill="#e6edf3" text-anchor="middle">Disclosure Q&amp;A Agent</text>
 <rect x="40" y="180" width="150" height="130" rx="14" fill="#161b22" stroke="#f78166" stroke-width="2"/>
-<text x="115" y="238" font-size="24" font-weight="700" fill="#e6edf3" text-anchor="middle">질문</text>
-<text x="115" y="276" font-size="17" font-weight="400" fill="#9da7b3" text-anchor="middle">공시·재무</text>
+<text x="115" y="238" font-size="24" font-weight="700" fill="#e6edf3" text-anchor="middle">Ask</text>
+<text x="115" y="276" font-size="17" font-weight="400" fill="#9da7b3" text-anchor="middle">filings</text>
 <path d="M196 245h26m-9-8 9 8-9 8" fill="none" stroke="#f78166" stroke-width="3"/>
 <rect x="230" y="180" width="150" height="130" rx="14" fill="#161b22" stroke="#f78166" stroke-width="2"/>
-<text x="305" y="238" font-size="24" font-weight="700" fill="#e6edf3" text-anchor="middle">조회</text>
-<text x="305" y="276" font-size="17" font-weight="400" fill="#9da7b3" text-anchor="middle">DART 데이터</text>
+<text x="305" y="238" font-size="24" font-weight="700" fill="#e6edf3" text-anchor="middle">Retrieve</text>
+<text x="305" y="276" font-size="17" font-weight="400" fill="#9da7b3" text-anchor="middle">DART data</text>
 <path d="M386 245h26m-9-8 9 8-9 8" fill="none" stroke="#f78166" stroke-width="3"/>
 <rect x="420" y="180" width="150" height="130" rx="14" fill="#161b22" stroke="#f78166" stroke-width="2"/>
-<text x="495" y="238" font-size="24" font-weight="700" fill="#e6edf3" text-anchor="middle">답변</text>
+<text x="495" y="238" font-size="24" font-weight="700" fill="#e6edf3" text-anchor="middle">Answer</text>
 <text x="495" y="276" font-size="17" font-weight="400" fill="#9da7b3" text-anchor="middle">LLM</text>
 <path d="M576 245h26m-9-8 9 8-9 8" fill="none" stroke="#f78166" stroke-width="3"/>
 <rect x="610" y="180" width="150" height="130" rx="14" fill="#161b22" stroke="#f78166" stroke-width="2"/>
-<text x="685" y="238" font-size="24" font-weight="700" fill="#e6edf3" text-anchor="middle">검증기</text>
-<text x="685" y="276" font-size="17" font-weight="400" fill="#9da7b3" text-anchor="middle">근거 대조</text>
-<text x="400" y="405" font-size="22" font-weight="400" fill="#f78166" text-anchor="middle">검증을 통과한 답만 내보낸다</text>
+<text x="685" y="238" font-size="24" font-weight="700" fill="#e6edf3" text-anchor="middle">Verify</text>
+<text x="685" y="276" font-size="17" font-weight="400" fill="#9da7b3" text-anchor="middle">evidence</text>
+<text x="400" y="405" font-size="22" font-weight="400" fill="#f78166" text-anchor="middle">Only verified answers go out</text>
 </svg>
