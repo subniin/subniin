@@ -13,6 +13,16 @@
 
 </div>
 
+### Currently
+
+<table>
+  <tr>
+    <td width="33%" valign="top">🛠️ <b>Building</b><br><a href="https://github.com/Multi-Bus/capstone_design">Multi-drone formation control</a> and <a href="https://github.com/subniin/come-back-home">Come Back Home</a></td>
+    <td width="33%" valign="top">📚 <b>Learning</b><br>Control barrier functions for collision avoidance</td>
+    <td width="33%" valign="top">🚀 <b>Last shipped</b><br><a href="https://github.com/subniin/tokk">Tokk</a>, web apps that react to sound</td>
+  </tr>
+</table>
+
 ### Highlights
 
 - **Disclosure Q&A Agent**: led a team of three, built the verifier, and submitted to the Mirae Asset Securities AI Festival.
