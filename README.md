@@ -24,7 +24,7 @@
 
 ### What I have built
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"><img src="assets/timeline-light.svg" width="100%" alt="Project timeline from November 2025 to December 2026"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg?v=2"><img src="assets/timeline-light.svg?v=2" width="100%" alt="Project timeline from November 2025 to December 2026"></picture>
 
 | Project | What it does | Period | Status |
 |:--|:--|:--|:--|
