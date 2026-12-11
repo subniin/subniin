@@ -13,22 +13,35 @@
 
 </div>
 
-### Currently
-
-<table>
-  <tr>
-    <td width="33%" valign="top">🛠️ <b>Building</b><br><a href="https://github.com/Multi-Bus/capstone_design">Multi-drone formation control</a> and <a href="https://github.com/subniin/come-back-home">Come Back Home</a></td>
-    <td width="33%" valign="top">📚 <b>Learning</b><br>Control barrier functions for collision avoidance</td>
-    <td width="33%" valign="top">🚀 <b>Last shipped</b><br><a href="https://github.com/subniin/tokk">Tokk</a>, web apps that react to sound</td>
-  </tr>
-</table>
-
 ### Highlights
 
-- **Disclosure Q&A Agent**: led a team of three, built the verifier, and submitted to the Mirae Asset Securities AI Festival.
-- **Station Cast**: team lead in charge of CI; entered in the Open Source Developer Competition.
-- **Tokk**: shipped 3 web apps and passed 10/10 in real-microphone tests.
-- **AI Coding Harness**: built a plugin (v0.1.5) that accepts AI work as done only when checks pass.
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlight-disclosure-dark.svg"><img src="assets/highlight-disclosure-light.svg" width="49%" alt="Disclosure Q&A Agent: led a team of three and built the verifier"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlight-station-dark.svg"><img src="assets/highlight-station-light.svg" width="49%" alt="Station Cast: team lead in charge of CI, covering 21 bus stops"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlight-tokk-dark.svg"><img src="assets/highlight-tokk-light.svg" width="49%" alt="Tokk: passed 10 of 10 real-microphone tests"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlight-harness-dark.svg"><img src="assets/highlight-harness-light.svg" width="49%" alt="AI Coding Harness v0.1.5: done only when checks pass"></picture>
+</p>
+
+### What I have built
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"><img src="assets/timeline-light.svg" width="100%" alt="Project timeline from November 2025 to December 2026"></picture>
+
+| Project | What it does | Period | Status |
+|:--|:--|:--|:--|
+| **[Multi-Drone Formation Control](https://github.com/Multi-Bus/capstone_design)** | Moves 6 drones indoors without collisions (capstone) | 2026.09&nbsp;– | <img src="assets/status-active.svg" alt="In progress"> |
+| **[Come Back Home](https://github.com/subniin/come-back-home)** | Haptic waist belt that guides rescuers back out | 2026.09&nbsp;– | <img src="assets/status-active.svg" alt="In progress"> |
+| **[Elephant Flow](https://github.com/subniin/elephant-flow-robustness)** | Tests how well early packets predict large network flows | 2026.10&nbsp;– | <img src="assets/status-active.svg" alt="In progress"> |
+| **[Genome Resequencing](https://github.com/subniin/genome-resequencing)** | De novo genome assembler in C (algorithms course) | 2026.11&nbsp;– | <img src="assets/status-active.svg" alt="In progress"> |
+| **[Tokk](https://github.com/subniin/tokk)** | Lets web apps react to claps, knocks, and clicks | 2026.11 | <img src="assets/status-live.svg" alt="Released"> |
+| **AI Coding Harness** (private) | Claude Code plugin that accepts work only when checks pass | 2026.10&nbsp;–&nbsp;11 | <img src="assets/status-live.svg" alt="Released"> |
+| **Disclosure Q&A Agent** (private) | Answers questions from company filings, with evidence | 2026.08&nbsp;–&nbsp;09 | <img src="assets/status-done.svg" alt="Completed"> |
+| **AI REPORT** (private) | Turns AI news into Korean card news | 2026.08&nbsp;–&nbsp;09 | <img src="assets/status-done.svg" alt="Completed"> |
+| **[DACON 2026](https://github.com/Multi-Bus/dacon-2026)** | Predicts a coding agent's next action | 2026.07 | <img src="assets/status-done.svg" alt="Completed"> |
+| **[Station Cast](https://github.com/Multi-Bus/station-cast)** | Estimates how many people wait at a bus stop | 2026.06&nbsp;–&nbsp;09 | <img src="assets/status-done.svg" alt="Completed"> |
+| **[Elequant-Miner](https://github.com/mmm-labs-kr/elequant-miner)** | LLM loop that generates and tests trading alphas | 2026.04&nbsp;–&nbsp;08 | <img src="assets/status-done.svg" alt="Completed"> |
+| **[Stocker](https://github.com/mmm-labs-kr/stocker-news-crawling-system)** | Collects, summarizes, and tags business news | 2026.03&nbsp;–&nbsp;05 | <img src="assets/status-done.svg" alt="Completed"> |
+| **[Marvest](https://github.com/mmm-labs-kr/marvest-trading-system)** | Backtests and scores automated trading strategies | 2025.12&nbsp;–&nbsp;2026.03 | <img src="assets/status-done.svg" alt="Completed"> |
+| **Crypto trading bots** (private) | Rule-based trading bots; the start of Marvest | 2025.11&nbsp;–&nbsp;2026.01 | <img src="assets/status-done.svg" alt="Completed"> |
 
 ### Featured projects
 
@@ -36,13 +49,13 @@
   <tr>
     <td width="50%" valign="top">
       <img src="assets/projects/capstone.jpg" alt="Drone formation remote dashboard">
-      <br><b><a href="https://github.com/Multi-Bus/capstone_design">Multi-Drone Formation Control</a></b> · In progress
+      <br><b><a href="https://github.com/Multi-Bus/capstone_design">Multi-Drone Formation Control</a></b>
       <br>Lightweight control that moves 6 drones indoors without collisions (capstone design). UWB positioning · BLE · CBF-QP collision avoidance. Simulation and hover tests done.
       <br><sub>Role: simulation, airframe tests, algorithms, UWB, BLE</sub>
     </td>
     <td width="50%" valign="top">
       <img src="assets/projects/come-back-home.jpg" alt="Come Back Home app: sensing and return-path screens">
-      <br><b><a href="https://github.com/subniin/come-back-home">Come Back Home</a></b> · In progress
+      <br><b><a href="https://github.com/subniin/come-back-home">Come Back Home</a></b>
       <br>A waist belt with 8 vibration motors that guides rescuers back out. Phone sensors → BLE → ESP32. Path recording and return-haptics tests done.
       <br><sub>Role: Android app, BLE link</sub>
     </td>
@@ -50,13 +63,13 @@
   <tr>
     <td width="50%" valign="top">
       <img src="assets/projects/tokk.jpg" alt="Tokk: two web apps that react to sound">
-      <br><b><a href="https://github.com/subniin/tokk">Tokk</a></b> · Live · <a href="https://subniin.github.io/tokk/">Demo</a>
+      <br><b><a href="https://github.com/subniin/tokk">Tokk</a></b> · <a href="https://subniin.github.io/tokk/">Demo</a>
       <br>An engine that makes web apps react to short sounds. Implemented with Kiro from 36 specs.
       <br><sub>Role: task direction, result verification</sub>
     </td>
     <td width="50%" valign="top">
       <img src="assets/projects/disclosure-agent.svg" alt="Disclosure Q&A Agent flow">
-      <br><b>Disclosure Q&A Agent</b> · Submitted · Private
+      <br><b>Disclosure Q&A Agent</b>
       <br>An agent that answers from filings and financial data (Mirae Asset AI Festival).
       <br><sub>Role: team lead, verifier</sub>
     </td>
@@ -64,13 +77,13 @@
   <tr>
     <td width="50%" valign="top">
       <img src="assets/projects/harness.svg" alt="AI Coding Harness flow">
-      <br><b>AI Coding Harness</b> · v0.1.5 · Private
+      <br><b>AI Coding Harness</b>
       <br>A Claude Code plugin that judges AI work by check results.
       <br><sub>Role: design, specs, review</sub>
     </td>
     <td width="50%" valign="top">
       <img src="assets/projects/station-cast.jpg" alt="Estimated waiting passengers by hour at a bus stop">
-      <br><b><a href="https://github.com/Multi-Bus/station-cast">Station Cast</a></b> · Entered
+      <br><b><a href="https://github.com/Multi-Bus/station-cast">Station Cast</a></b>
       <br>Estimates how many people wait at a bus stop from boarding data (Open Source Developer Competition).
       <br><sub>Role: team lead, CI</sub>
     </td>
@@ -95,24 +108,4 @@
 
 ### Tech stack
 
-**Languages** &nbsp;
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C/C++">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=TypeScript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
-
-**Backend & app** &nbsp;
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=FastAPI&logoColor=white" alt="FastAPI">
-<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android">
-
-**Embedded & robotics** &nbsp;
-<img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32">
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32">
-<img src="https://img.shields.io/badge/ArduPilot-1F6FEB?style=flat-square" alt="ArduPilot">
-<img src="https://img.shields.io/badge/Gazebo-FF6600?style=flat-square" alt="Gazebo">
-
-**AI & tools** &nbsp;
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code">
-<img src="https://img.shields.io/badge/Kiro-8A4FFF?style=flat-square" alt="Kiro">
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=Git&logoColor=white" alt="Git">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Python, C/C++, TypeScript, Java, Node.js, FastAPI, Android, STM32, ESP32, ArduPilot, Gazebo, Claude Code, Kiro, Git"></picture>
