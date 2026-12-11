@@ -2,14 +2,13 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Kim Subin. A developer who verifies with tests and records. Dongguk University, Computer and AI.">
+  <img src="assets/banner-light.svg" width="100%" alt="Kim Subin. Dongguk University, Computer and AI.">
 </picture>
 
 <p>
   <a href="mailto:coolcool1210@gmail.com"><img src="https://img.shields.io/badge/Email-c14438?style=for-the-badge&logo=Gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<p>I build drone formations, haptic devices, and AI tools that check their own work.</p>
 
 </div>
 
