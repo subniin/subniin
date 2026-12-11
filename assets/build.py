@@ -324,7 +324,7 @@ def stack(th):
 
 for mode, th in THEMES.items():
     save(f"banner-{mode}.svg", banner(th))
-    save(f"timeline-{mode}.svg", timeline(th))
+    save(f"project-timeline-{mode}.svg", timeline(th))
     save(f"stack-{mode}.svg", stack(th))
     for f, idx, big, name, desc in HIGHLIGHTS:
         save(f"highlight-{f}-{mode}.svg", tile(th, idx, big, name, desc))
