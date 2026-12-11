@@ -38,15 +38,6 @@
 | **[Marvest](https://github.com/mmm-labs-kr/marvest-trading-system)** | Backtests and scores automated trading strategies | 2025.12&nbsp;–&nbsp;2026.03 | <img src="assets/status-done.svg" alt="Completed"> |
 | **Crypto trading bots** (private) | Rule-based trading bots; the start of Marvest | 2025.11&nbsp;–&nbsp;2026.01 | <img src="assets/status-done.svg" alt="Completed"> |
 
-### GitHub stats
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/0-profile-details.svg"><img src="profile-summary-card-output/github/0-profile-details.svg" width="100%" alt="Profile details and contributions over time"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/3-stats.svg"><img src="profile-summary-card-output/github/3-stats.svg" width="49%" alt="GitHub stats"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/1-repos-per-language.svg"><img src="profile-summary-card-output/github/1-repos-per-language.svg" width="49%" alt="Top languages by repository"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=subniin&hide_border=true&theme=github-dark-blue"><img src="https://streak-stats.demolab.com/?user=subniin&hide_border=true" width="60%" alt="GitHub streak"></picture>
-</p>
-
 ### Tech stack
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Python, C/C++, TypeScript, Java, Node.js, FastAPI, Android, STM32, ESP32, ArduPilot, Gazebo, Claude Code, Kiro, Git"></picture>
