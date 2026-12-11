@@ -231,9 +231,8 @@ def banner(th, cx=965, cy=182):
     still = f'<path fill="none" stroke="{colors[0]}" stroke-width="4" stroke-linecap="round" d="{path(still_pts)}"/>' + text(cx, 372, SHAPES[0][0], 21, th["sub"], 600, "middle")
     return svg(1280, 400, "Kim Subin", '<style>.s{display:none}@media (prefers-reduced-motion:reduce){.m{display:none}.s{display:inline}}</style>'
         + f'<rect x=".5" y=".5" width="1279" height="399" rx="24" fill="{th["card"]}" stroke="{th["line"]}"/><g class="m">{moving}</g><g class="s">{still}</g>'
-        + text(72, 186, "Kim Subin", 76, th["fg"], 700, "start", ' letter-spacing="-2"')
-        + text(76, 240, "A developer who verifies with tests and records", 28, th["fg"])
-        + text(76, 282, "Dongguk University · Computer and AI", 22, th["sub"]))
+        + text(72, 212, "Kim Subin", 76, th["fg"], 700, "start", ' letter-spacing="-2"')
+        + text(76, 258, "Dongguk University · Computer and AI", 22, th["sub"]))
 
 
 # ---------- highlight tiles ----------
@@ -323,7 +322,7 @@ def stack(th):
 
 
 for mode, th in THEMES.items():
-    save(f"banner-{mode}.svg", banner(th))
+    save(f"profile-banner-{mode}.svg", banner(th))
     save(f"project-timeline-{mode}.svg", timeline(th))
     save(f"stack-{mode}.svg", stack(th))
     for f, idx, big, name, desc in HIGHLIGHTS:
