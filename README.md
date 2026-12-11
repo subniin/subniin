@@ -28,6 +28,9 @@
 
 | Project | What it does | Period | Status |
 |:--|:--|:--|:--|
+| **SpotOn** (private) | Times spray and air-jet valves to the millisecond on QNX, in simulation (QNX Global Hackathon 2026) | 2026.12&nbsp;– | <img src="assets/status-active.svg" alt="In progress"> |
+| **Platoon** (private) | Keeps four simulated trucks safely apart on QNX, even when the radio fails (QNX Global Hackathon 2026) | 2026.12&nbsp;– | <img src="assets/status-active.svg" alt="In progress"> |
+| **Loop Closer** (private) | Jira app that updates risk analysis before a corrective action can close (Atlassian Codegeist 2026) | 2026.12&nbsp;– | <img src="assets/status-active.svg" alt="In progress"> |
 | **[Multi-Drone Formation Control](https://github.com/Multi-Bus/capstone_design)** | Moves 6 drones indoors without collisions (capstone) | 2026.09&nbsp;– | <img src="assets/status-active.svg" alt="In progress"> |
 | **[Come Back Home](https://github.com/subniin/come-back-home)** | Haptic waist belt that guides rescuers back out | 2026.09&nbsp;– | <img src="assets/status-active.svg" alt="In progress"> |
 | **[Elephant Flow](https://github.com/subniin/elephant-flow-robustness)** | Tests how well early packets predict large network flows | 2026.10&nbsp;– | <img src="assets/status-active.svg" alt="In progress"> |

@@ -259,6 +259,7 @@ TIMELINE = [
     ("Station Cast", 7, 11, "done"), ("DACON 2026", 8, 9, "done"), ("Disclosure Q&amp;A Agent", 9, 11, "done"), ("AI REPORT", 9, 11, "done"),
     ("Come Back Home", 10, None, "active"), ("Multi-Drone Formation", 10, None, "active"), ("AI Coding Harness", 11, 13, "live"),
     ("Elephant Flow", 11, None, "active"), ("Tokk", 12, 13, "live"), ("Genome Resequencing", 12, None, "active"),
+    ("SpotOn", 13, None, "active"), ("Platoon", 13, None, "active"), ("Loop Closer", 13, None, "active"),
 ]
 STATE = {"active": ("#2f81f7", "In progress"), "live": ("#2da44e", "Released"), "done": ("#7d8590", "Completed")}
 
