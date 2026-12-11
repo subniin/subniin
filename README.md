@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Kim Subin. Dongguk University, Computer and AI.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-dark.svg">
+  <img src="assets/profile-banner-light.svg" width="100%" alt="Kim Subin. Dongguk University, Computer and AI.">
 </picture>
 
 <p>
