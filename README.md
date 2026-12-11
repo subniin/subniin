@@ -38,68 +38,14 @@
 | **[Marvest](https://github.com/mmm-labs-kr/marvest-trading-system)** | Backtests and scores automated trading strategies | 2025.12&nbsp;–&nbsp;2026.03 | <img src="assets/status-done.svg" alt="Completed"> |
 | **Crypto trading bots** (private) | Rule-based trading bots; the start of Marvest | 2025.11&nbsp;–&nbsp;2026.01 | <img src="assets/status-done.svg" alt="Completed"> |
 
-### Featured projects
+### GitHub stats
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/projects/capstone.jpg" alt="Drone formation remote dashboard">
-      <br><b><a href="https://github.com/Multi-Bus/capstone_design">Multi-Drone Formation Control</a></b>
-      <br>Lightweight control that moves 6 drones indoors without collisions (capstone design). UWB positioning · BLE · CBF-QP collision avoidance. Simulation and hover tests done.
-      <br><sub>Role: simulation, airframe tests, algorithms, UWB, BLE</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/projects/come-back-home.jpg" alt="Come Back Home app: sensing and return-path screens">
-      <br><b><a href="https://github.com/subniin/come-back-home">Come Back Home</a></b>
-      <br>A waist belt with 8 vibration motors that guides rescuers back out. Phone sensors → BLE → ESP32. Path recording and return-haptics tests done.
-      <br><sub>Role: Android app, BLE link</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/projects/tokk.jpg" alt="Tokk: two web apps that react to sound">
-      <br><b><a href="https://github.com/subniin/tokk">Tokk</a></b> · <a href="https://subniin.github.io/tokk/">Demo</a>
-      <br>An engine that makes web apps react to short sounds. Implemented with Kiro from 36 specs.
-      <br><sub>Role: task direction, result verification</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/projects/disclosure-agent.svg" alt="Disclosure Q&A Agent flow">
-      <br><b>Disclosure Q&A Agent</b>
-      <br>An agent that answers from filings and financial data (Mirae Asset AI Festival).
-      <br><sub>Role: team lead, verifier</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/projects/harness.svg" alt="AI Coding Harness flow">
-      <br><b>AI Coding Harness</b>
-      <br>A Claude Code plugin that judges AI work by check results.
-      <br><sub>Role: design, specs, review</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/projects/station-cast.jpg" alt="Estimated waiting passengers by hour at a bus stop">
-      <br><b><a href="https://github.com/Multi-Bus/station-cast">Station Cast</a></b>
-      <br>Estimates how many people wait at a bus stop from boarding data (Open Source Developer Competition).
-      <br><sub>Role: team lead, CI</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/projects/stocker.svg" alt="Stocker news pipeline flow">
-      <br><b><a href="https://github.com/mmm-labs-kr/stocker-news-crawling-system">Stocker</a></b>
-      <br>A pipeline that collects, summarizes, and tags business news by industry theme.
-    </td>
-    <td width="50%" valign="top">
-      <b>How I work with AI</b>
-      <ul>
-        <li>Split work into 36 task specs for Kiro</li>
-        <li>5 hooks check automatically on save</li>
-        <li>An MCP server lets the AI hear sounds and read scores</li>
-        <li>A plugin that decides completion from check results (the harness)</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/0-profile-details.svg"><img src="profile-summary-card-output/github/0-profile-details.svg" width="100%" alt="Profile details and contributions over time"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/3-stats.svg"><img src="profile-summary-card-output/github/3-stats.svg" width="49%" alt="GitHub stats"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/1-repos-per-language.svg"><img src="profile-summary-card-output/github/1-repos-per-language.svg" width="49%" alt="Top languages by repository"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=subniin&hide_border=true&theme=github-dark-blue"><img src="https://streak-stats.demolab.com/?user=subniin&hide_border=true" width="60%" alt="GitHub streak"></picture>
+</p>
 
 ### Tech stack
 
