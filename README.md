@@ -15,13 +15,6 @@
 
 ### Highlights
 
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlight-disclosure-dark.svg"><img src="assets/highlight-disclosure-light.svg" width="49%" alt="Disclosure Q&A Agent: led a team of three and built the verifier"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlight-station-dark.svg"><img src="assets/highlight-station-light.svg" width="49%" alt="Station Cast: team lead in charge of CI, covering 21 bus stops"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlight-tokk-dark.svg"><img src="assets/highlight-tokk-light.svg" width="49%" alt="Tokk: passed 10 of 10 real-microphone tests"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlight-harness-dark.svg"><img src="assets/highlight-harness-light.svg" width="49%" alt="AI Coding Harness v0.1.5: done only when checks pass"></picture>
-</p>
-
 ### What I have built
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-timeline-dark.svg"><img src="assets/project-timeline-light.svg" width="100%" alt="Project timeline from November 2025 to December 2026"></picture>
