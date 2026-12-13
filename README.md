@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-dark.svg?v=3">
-  <img src="assets/profile-banner-light.svg?v=3" width="100%" alt="Kim Subin. Dongguk University, Computer and AI.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-dark.svg?v=4">
+  <img src="assets/profile-banner-light.svg?v=4" width="100%" alt="Kim Subin. Dongguk University, Computer and AI.">
 </picture>
 
 <p>
@@ -13,7 +13,7 @@
 
 ### What I have built
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-timeline-dark.svg?v=3"><img src="assets/project-timeline-light.svg?v=3" width="100%" alt="Project timeline"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-timeline-dark.svg?v=4"><img src="assets/project-timeline-light.svg?v=4" width="100%" alt="Project timeline"></picture>
 
 | Project | What it does | Period | Status |
 |:--|:--|:--|:--|
