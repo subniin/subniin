@@ -160,12 +160,33 @@ def dna():
     return out
 
 
+def loop():
+    # Closed loop: CAPA -> FMEA -> control plan -> approval, back to CAPA.
+    out = []
+    for r in (1.0, .88):
+        out.append([(r * math.cos(a), r * math.sin(a), 0)
+                    for a in [2 * math.pi * i / 72 for i in range(73)]])
+    # Arrowhead at the top, pointing along the loop
+    out.append([(-.18, 1.18, 0), (.22, .94, 0), (-.1, .78, 0)])
+    out.append([(-.18, 1.18, 0), (.05, .94, 0)])
+    # Four stage nodes on the ring
+    for k in range(4):
+        a = math.pi / 4 + k * math.pi / 2
+        cx, cy = .94 * math.cos(a), .94 * math.sin(a)
+        out.append(ring(cx, cy, 0, .16))
+        out.append(ring(cx, cy, 0, .07))
+    # Checkmark in the centre: closure approved
+    out.append([(-.38, -.02, 0), (-.1, -.34, 0), (.42, .38, 0)])
+    out.append([(-.38, .1, 0), (-.1, -.22, 0), (.42, .5, 0)])
+    return out
+
+
 # name, model, camera pitch (degrees), scale, color
 SHAPES = [
     ("Multi-Drone Formation Control", drone, 28, 105, "#2f81f7"),
     ("Come Back Home", belt, 20, 118, "#e8871e"),
     ("Tokk", sound, 10, 125, "#f2603c"),
-    ("Loop Closer", document, 8, 118, "#8957e5"),
+    ("Loop Closer", loop, 14, 118, "#8957e5"),
     ("Stopcast", bus, 9, 118, "#1f9e8f"),
 ]
 
