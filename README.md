@@ -1,42 +1,33 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-dark.svg">
-  <img src="assets/profile-banner-light.svg" width="100%" alt="Kim Subin. Dongguk University, Computer and AI.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-dark.svg?v=2">
+  <img src="assets/profile-banner-light.svg?v=2" width="100%" alt="Kim Subin. Dongguk University, Computer and AI.">
 </picture>
 
 <p>
   <a href="mailto:coolcool1210@gmail.com"><img src="https://img.shields.io/badge/Email-c14438?style=for-the-badge&logo=Gmail&logoColor=white" alt="Email"></a>
 </p>
 
-
 </div>
 
 ### Highlights
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlight-drone-dark.svg"><img src="assets/highlight-drone-light.svg" width="49%" alt="Multi-Drone Formation: 6 drones"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlight-belt-dark.svg"><img src="assets/highlight-belt-light.svg" width="49%" alt="Come Back Home: 8 motors"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlight-tokk-dark.svg"><img src="assets/highlight-tokk-light.svg" width="49%" alt="Tokk: 10 / 10"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlight-loop-dark.svg"><img src="assets/highlight-loop-light.svg" width="49%" alt="Loop Closer: Codegeist"></picture>
+
 ### What I have built
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-timeline-dark.svg"><img src="assets/project-timeline-light.svg" width="100%" alt="Project timeline from November 2025 to December 2026"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-timeline-dark.svg?v=2"><img src="assets/project-timeline-light.svg?v=2" width="100%" alt="Project timeline"></picture>
 
 | Project | What it does | Period | Status |
 |:--|:--|:--|:--|
-| **SpotOn** (private) | Times spray and air-jet valves to the millisecond on QNX, in simulation (QNX Global Hackathon 2026) | 2026.12&nbsp;– | <img src="assets/status-active.svg" alt="In progress"> |
-| **Platoon** (private) | Keeps four simulated trucks safely apart on QNX, even when the radio fails (QNX Global Hackathon 2026) | 2026.12&nbsp;– | <img src="assets/status-active.svg" alt="In progress"> |
+| **Multi-Drone Formation Control** (private) | Moves 6 drones indoors without collisions, one UWB tag per drone for positioning and path sharing (capstone) | 2026.09&nbsp;– | <img src="assets/status-active.svg" alt="In progress"> |
+| **[Come Back Home](https://github.com/subniin/come-back-home)** | Haptic waist belt that guides rescuers back out, 8 vibration motors on ESP32 | 2026.09&nbsp;– | <img src="assets/status-active.svg" alt="In progress"> |
+| **[Tokk](https://github.com/subniin/tokk)** | Lets web apps react to claps, knocks, and clicks, all on-device | 2026.11 | <img src="assets/status-live.svg" alt="Released"> |
 | **Loop Closer** (private) | Jira app that updates risk analysis before a corrective action can close (Atlassian Codegeist 2026) | 2026.12&nbsp;– | <img src="assets/status-active.svg" alt="In progress"> |
-| **[Multi-Drone Formation Control](https://github.com/Multi-Bus/capstone_design)** | Moves 6 drones indoors without collisions (capstone) | 2026.09&nbsp;– | <img src="assets/status-active.svg" alt="In progress"> |
-| **[Come Back Home](https://github.com/subniin/come-back-home)** | Haptic waist belt that guides rescuers back out | 2026.09&nbsp;– | <img src="assets/status-active.svg" alt="In progress"> |
-| **[Elephant Flow](https://github.com/subniin/elephant-flow-robustness)** | Tests how well early packets predict large network flows | 2026.10&nbsp;– | <img src="assets/status-active.svg" alt="In progress"> |
-| **[Genome Resequencing](https://github.com/subniin/genome-resequencing)** | De novo genome assembler in C (algorithms course) | 2026.11&nbsp;– | <img src="assets/status-active.svg" alt="In progress"> |
-| **[Tokk](https://github.com/subniin/tokk)** | Lets web apps react to claps, knocks, and clicks | 2026.11 | <img src="assets/status-live.svg" alt="Released"> |
-| **AI Coding Harness** (private) | Claude Code plugin that accepts work only when checks pass | 2026.10&nbsp;–&nbsp;11 | <img src="assets/status-live.svg" alt="Released"> |
-| **Disclosure Q&A Agent** (private) | Answers questions from company filings, with evidence | 2026.08&nbsp;–&nbsp;09 | <img src="assets/status-done.svg" alt="Completed"> |
-| **AI REPORT** (private) | Turns AI news into Korean card news | 2026.08&nbsp;–&nbsp;09 | <img src="assets/status-done.svg" alt="Completed"> |
-| **[DACON 2026](https://github.com/Multi-Bus/dacon-2026)** | Predicts a coding agent's next action | 2026.07 | <img src="assets/status-done.svg" alt="Completed"> |
-| **[Station Cast](https://github.com/Multi-Bus/station-cast)** | Estimates how many people wait at a bus stop | 2026.06&nbsp;–&nbsp;09 | <img src="assets/status-done.svg" alt="Completed"> |
-| **[Elequant-Miner](https://github.com/mmm-labs-kr/elequant-miner)** | LLM loop that generates and tests trading alphas | 2026.04&nbsp;–&nbsp;08 | <img src="assets/status-done.svg" alt="Completed"> |
-| **[Stocker](https://github.com/mmm-labs-kr/stocker-news-crawling-system)** | Collects, summarizes, and tags business news | 2026.03&nbsp;–&nbsp;05 | <img src="assets/status-done.svg" alt="Completed"> |
-| **[Marvest](https://github.com/mmm-labs-kr/marvest-trading-system)** | Backtests and scores automated trading strategies | 2025.12&nbsp;–&nbsp;2026.03 | <img src="assets/status-done.svg" alt="Completed"> |
-| **Crypto trading bots** (private) | Rule-based trading bots; the start of Marvest | 2025.11&nbsp;–&nbsp;2026.01 | <img src="assets/status-done.svg" alt="Completed"> |
 
 ### Tech stack
 

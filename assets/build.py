@@ -73,6 +73,29 @@ def house():
     return out
 
 
+def belt():
+    out = []
+    for y in (-.4, .4):
+        out.append([(1.3 * math.cos(a), y, .92 * math.sin(a))
+                    for a in [2 * math.pi * i / 64 for i in range(65)]])
+    for i in range(16):
+        a = 2 * math.pi * i / 16
+        x, z = 1.3 * math.cos(a), .92 * math.sin(a)
+        out.append([(x, -.4, z), (x, .4, z)])
+    for k in range(8):
+        a = 2 * math.pi * k / 8 + math.pi / 2
+        cx, cz = 1.33 * math.cos(a), .95 * math.sin(a)
+        tx, tz = -math.sin(a), math.cos(a)
+        for r in (.2, .1):
+            out.append([(cx + r * math.cos(t) * tx, r * math.sin(t), cz + r * math.cos(t) * tz)
+                        for t in [2 * math.pi * i / 24 for i in range(25)]])
+    for z in (.92, 1.08):
+        out.append(flat([(-.32, -.42), (.32, -.42), (.32, .42), (-.32, .42)], z))
+    for x, y in ((-.32, -.42), (.32, -.42), (.32, .42), (-.32, .42)):
+        out.append([(x, y, .92), (x, y, 1.08)])
+    return out
+
+
 def sound():
     out = []
     for i, h in enumerate((.3, .62, .95, .5, .8, .42, .2)):
@@ -140,13 +163,9 @@ def dna():
 # name, model, camera pitch (degrees), scale, color
 SHAPES = [
     ("Multi-Drone Formation Control", drone, 28, 105, "#2f81f7"),
-    ("Come Back Home", house, 12, 118, "#e8871e"),
+    ("Come Back Home", belt, 20, 118, "#e8871e"),
     ("Tokk", sound, 10, 125, "#f2603c"),
-    ("Disclosure Q&amp;A Agent", document, 8, 118, "#8957e5"),
-    ("Station Cast", bus, 9, 118, "#1f9e8f"),
-    ("AI Coding Harness", shield, 8, 122, "#d97757"),
-    ("Stocker", candles, 10, 118, "#2da44e"),
-    ("Genome Resequencing", dna, 6, 112, "#db61a2"),
+    ("Loop Closer", document, 8, 118, "#8957e5"),
 ]
 
 
@@ -237,10 +256,10 @@ def banner(th, cx=965, cy=182):
 
 # ---------- highlight tiles ----------
 HIGHLIGHTS = [
-    ("disclosure", 3, "Team lead", "Disclosure Q&amp;A Agent", "Led 3 people, built the verifier"),
-    ("station", 4, "21 stops", "Station Cast", "Team lead, in charge of CI"),
+    ("drone", 0, "6 drones", "Multi-Drone Formation", "Indoor swap, zero collisions in sim"),
+    ("belt", 1, "8 motors", "Come Back Home", "Haptic belt that guides rescuers out"),
     ("tokk", 2, "10 / 10", "Tokk", "Real-microphone tests passed"),
-    ("harness", 5, "v0.1.5", "AI Coding Harness", "Done only when checks pass"),
+    ("loop", 3, "Codegeist", "Loop Closer", "FMEA stays current in Jira"),
 ]
 
 
@@ -254,11 +273,10 @@ def tile(th, idx, big, name, desc):
 
 # ---------- timeline: name, start, end (months since 2025-11; None = ongoing), state ----------
 TIMELINE = [
-    ("Crypto trading bots", 0, 3, "done"), ("Marvest", 1, 5, "done"), ("Stocker", 4, 7, "done"), ("Elequant-Miner", 5, 10, "done"),
-    ("Station Cast", 7, 11, "done"), ("DACON 2026", 8, 9, "done"), ("Disclosure Q&amp;A Agent", 9, 11, "done"), ("AI REPORT", 9, 11, "done"),
-    ("Come Back Home", 10, None, "active"), ("Multi-Drone Formation", 10, None, "active"), ("AI Coding Harness", 11, 13, "live"),
-    ("Elephant Flow", 11, None, "active"), ("Tokk", 12, 13, "live"), ("Genome Resequencing", 12, None, "active"),
-    ("SpotOn", 13, None, "active"), ("Platoon", 13, None, "active"), ("Loop Closer", 13, None, "active"),
+    ("Multi-Drone Formation", 10, None, "active"),
+    ("Come Back Home", 10, None, "active"),
+    ("Tokk", 12, 13, "live"),
+    ("Loop Closer", 13, None, "active"),
 ]
 STATE = {"active": ("#2f81f7", "In progress"), "live": ("#2da44e", "Released"), "done": ("#7d8590", "Completed")}
 
