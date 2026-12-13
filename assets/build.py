@@ -166,6 +166,7 @@ SHAPES = [
     ("Come Back Home", belt, 20, 118, "#e8871e"),
     ("Tokk", sound, 10, 125, "#f2603c"),
     ("Loop Closer", document, 8, 118, "#8957e5"),
+    ("Stopcast", bus, 9, 118, "#1f9e8f"),
 ]
 
 
@@ -277,6 +278,7 @@ TIMELINE = [
     ("Come Back Home", 10, None, "active"),
     ("Tokk", 12, 13, "live"),
     ("Loop Closer", 13, None, "active"),
+    ("Stopcast", 13, None, "live"),
 ]
 STATE = {"active": ("#2f81f7", "In progress"), "live": ("#2da44e", "Released"), "done": ("#7d8590", "Completed")}
 
